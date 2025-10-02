@@ -1,0 +1,361 @@
+*{
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    
+}
+
+.nav{
+    height: 100px;
+    width: 100%;
+   /* background-color: black;*/
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    padding: 0 150px;
+    gap: 50px;
+    position: fixed;
+    z-index: 99;
+}
+
+.nav img{
+    background-size: cover;
+    background-position: center;
+    height: 100px;
+    width: 150px;
+}
+
+.nav h4{
+    font-weight: 500;
+}
+
+video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: fixed;
+    z-index: -1;
+}
+
+.main{
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.37);
+   
+}
+
+.page1{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.page1 h1{
+    font-size: 6rem;
+    font-weight: 800;
+    position: relative;
+}
+
+.page1 h1::before{
+    content: "FEEL. RIDE. ENJOY.";
+    position: absolute;
+    color: rgb(0, 0, 0);
+    top: -5px;
+   left: -5px;
+   z-index: -1;
+   -webkit-text-stroke: 1.5px rgba(255, 176, 5, 0.396);
+}
+
+.page1 h2{
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.page1 p{
+    font-size: 1rem;
+    font-weight: 400;
+    width: 40%;
+    margin-top: 10px;
+    
+}
+
+.page2{
+    min-height: 100vh;
+    width: 100%;
+}
+
+.scoller{
+    /*background-color: red;*/
+    white-space: nowrap;
+    overflow-x:auto;
+    overflow-y: hidden;
+    position: relative;
+    z-index: 10;
+   
+}
+
+
+.scroller1{
+    display: inline-block;
+    white-space: nowrap;
+    animation-name: scroll;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-duration: 25s;      
+}
+
+.scoller::-webkit-scrollbar{
+    display: none;
+}
+
+.scoller h4{
+    display: inline-block;
+    font-size: 4rem;
+    font-weight: 800;
+    margin-right: 10px;
+    -webkit-text-stroke: 2px red;
+    color: transparent;
+    transition: linear all 0.5s;
+    
+}
+
+.scoller h4:hover{
+    color: red;
+    
+}
+
+@keyframes scroll {
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+
+.about{
+    width: 100%;
+    height: 40vh;
+    /*background-color: red;*/
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.about img{
+    height: 250px;
+    width: 250px;
+    object-fit: cover;
+    border-radius: 8px;  
+}
+
+.about-us{
+    width:40%;
+    text-align: center;
+}
+
+.about-us h2{
+    font-size: 3rem;
+    font-weight: 750;
+   margin-bottom: 15px; 
+}
+
+.about-us p{
+    font-weight: 1rem;
+    font-size: 1rem; 
+}
+
+.box{
+    width: 100%;
+    height: 60vh;
+    /* background-color: red; */
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
+
+.boxes{
+    height: 40vh;
+    width: 25%;
+    /* background-color: #fff; */
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+#boxes1{
+  background-image:url(Royal-Enfield-Shotgun-650-2-1.jpg);
+}
+
+#boxes2{
+    background-image: url(royal1.webp);
+}
+
+#boxes3{
+    background-image: url(feature-1342-6689.jpg);
+}
+
+.overlays{
+   height: 100%;
+   width: 100%;
+   background-color: red;
+   padding-top: 70px;
+   padding: 60px;
+   opacity: 0;
+   transition: all ease 0.6s;
+}
+
+.overlays h3{
+    color: rgb(255, 255, 255);
+    font-size: 1.4rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.overlays p{
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.boxes:hover .overlays{
+    opacity: 1;
+}
+
+.section{
+    width: 100%;
+    height: 20vh;
+    background: linear-gradient(to left bottom,black,red);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section h1{
+    color: black;
+    font-size: 1.5rem;
+    width: 40%;
+    line-height: 40px;
+    font-weight: 800;
+}
+
+.page4{
+    height: 50vh;
+    width: 100%;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    position: relative;
+}
+
+.elem{
+     height: 60%;
+     width: 26%;
+     overflow: hidden;
+     border-radius: 20px;
+     position: relative;
+     transition: all ease 0.5s;
+}
+
+.elem h2{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:red;
+    color: black;
+    font-weight: 900;
+    position: absolute;
+    z-index: 10;
+   
+}
+
+.elem img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    transition: all ease 0.5s;
+    scale: 1.1;
+}
+
+.elem:hover h2{
+    color: #fff;
+    background-color: transparent;
+}
+
+.elem:hover img{
+   scale: 1;
+}
+
+.page4 h1{
+    font-size: 80px;
+    position: absolute;
+    top: 10px;
+    -webkit-text-stroke: 2px white;
+    color: black;
+}
+
+.footer{
+    height: 40vh;
+    width: 100%;
+    background-color: red;
+    background: linear-gradient(to left bottom,black,red);
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+   position: relative;
+   overflow: hidden;
+}
+
+.footer>img{
+    position: absolute;
+    left: 0;
+    height: 100%;
+    z-index: 0;
+}
+
+.f1, img{
+   height: 250px;
+   width: 100%;
+}
+
+.footer h3{
+    line-height: 35px;
+    color: black;
+  
+}
+
+.f2 h3{
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+.f3 h3{
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.f4 h3{
+    font-weight: 550;
+    font-size: 1.1rem;
+}
+
+
+
+
